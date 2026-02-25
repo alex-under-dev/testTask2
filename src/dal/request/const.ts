@@ -1,0 +1,1 @@
+export const UNAUTHORIZED_STATUSES_CODE = [401, 403]

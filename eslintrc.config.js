@@ -45,7 +45,7 @@ module.exports = {
     'plugin:@typescript-eslint/recommended',
     'plugin:import/typescript',
   ],
-
+  ignores: ['dist/**','node_modules','.babelrc'],
   parserOptions: {
     parser: '@typescript-eslint/parser',
   },
